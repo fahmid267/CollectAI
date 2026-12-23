@@ -4,6 +4,8 @@ import {
   deepseek,
   gemini,
   grokLogo,
+  perplexityLogo,
+  githubCopilotLogo,
 } from "../assets";
 
 export const tools = [
@@ -89,7 +91,7 @@ export const additionalTools = [
     title: "Perplexity",
     description: "An answer engine that searches the web and summarizes findings with cited sources.",
     creator: "Perplexity AI",
-    image: null,
+    image: perplexityLogo,
     link: "https://www.perplexity.ai/",
     categories: ["research", "text-generation"],
     tags: ["Web Search", "Citations", "Research"],
@@ -100,7 +102,7 @@ export const additionalTools = [
     title: "GitHub Copilot",
     description: "An AI coding assistant that helps developers write, understand, and improve code.",
     creator: "GitHub",
-    image: null,
+    image: githubCopilotLogo,
     link: "https://github.com/features/copilot",
     categories: ["code-generation"],
     tags: ["Coding", "Autocomplete", "Developer Tools"],
