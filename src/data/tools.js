@@ -6,6 +6,12 @@ import {
   grokLogo,
   perplexityLogo,
   githubCopilotLogo,
+  cursorLogo,
+  midjourneyLogo,
+  adobeFireflyLogo,
+  notbookLmLogo,
+  notionLogo,
+  runwayLogo,
 } from "../assets";
 
 export const tools = [
