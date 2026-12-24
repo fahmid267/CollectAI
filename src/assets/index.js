@@ -1,5 +1,6 @@
 import adobeFireflyLogo from "./images/tool_logos/adobe_firefly.png";
 import brainstormingCategory from "./images/category_images/brainstorming.jpg";
+import canvaLogo from "./images/tool_logos/canva.png";
 import chatGptLogo from "./images/tool_logos/chatGpt.png";
 import claudeLogo from "./images/tool_logos/claude.png";
 import codeCategory from "./images/category_images/code_generation.jpg";
@@ -8,6 +9,7 @@ import deepseek from "./images/tool_logos/deepseek.png";
 import fileCategory from "./images/category_images/file_analysis.png";
 import gemini from "./images/tool_logos/google_gemini.png";
 import githubCopilotLogo from "./images/tool_logos/github_copilot.png";
+import grammarlyLogo from "./images/tool_logos/grammarly.png";
 import grokLogo from "./images/tool_logos/grok.png";
 import imageCategory from "./images/category_images/image_generation.jpg";
 import midjourneyLogo from "./images/tool_logos/midjourney.png";
@@ -34,6 +36,8 @@ export {
   notbookLmLogo,
   notionLogo,
   runwayLogo,
+  canvaLogo,
+  grammarlyLogo,
   codeCategory,
   textCategory,
   imageCategory,

@@ -12,6 +12,8 @@ import {
   notbookLmLogo,
   notionLogo,
   runwayLogo,
+  canvaLogo,
+  grammarlyLogo,
 } from "../assets";
 
 export const tools = [
@@ -152,7 +154,7 @@ export const additionalTools = [
     title: "Canva Magic Studio",
     description: "AI-powered design features that help create presentations, graphics, and other content.",
     creator: "Canva",
-    image: null,
+    image: canvaLogo,
     link: "https://www.canva.com/magic/",
     categories: ["image-generation", "text-generation", "brainstorming"],
     tags: ["Design", "Writing", "Presentations"],
@@ -185,7 +187,7 @@ export const additionalTools = [
     title: "Grammarly",
     description: "An AI writing assistant for improving clarity, tone, and correctness across your writing.",
     creator: "Grammarly",
-    image: null,
+    image: grammarlyLogo,
     link: "https://www.grammarly.com/",
     categories: ["text-generation"],
     tags: ["Writing", "Editing", "Communication"],
